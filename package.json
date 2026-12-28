@@ -1,6 +1,6 @@
 {
   "name": "mein-simmertal-cms",
-  "version": "1.2.0",
+  "version": "1.5.1",
   "private": true,
   "description": "Deployment of Sveltia CMS Additions on Cloudflare Workers",
   "license": "MIT",
@@ -10,9 +10,9 @@
     "dev": "wrangler dev"
   },
   "dependencies": {
-    "@sveltia/cms-additions": "1.2.0"
+    "@sveltia/cms-additions": "1.5.1"
   },
   "devDependencies": {
-    "wrangler": "4.170.0"
+    "wrangler": "4.176.2"
   }
 }
